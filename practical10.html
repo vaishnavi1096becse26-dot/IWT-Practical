@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Chitkara Portal (WCAG 2.1 Compliant)</title>
+    <style>
+        /* High contrast keyboard focus indicators for accessibility */
+        :focus {
+            outline: 3px solid #ffbf47;
+            outline-offset: 2px; }
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: #000;
+            color: #fff;
+            padding: 8px;
+            z-index: 100;}
+        .skip-link:focus {
+            top: 0;}
+    </style>
+</head>
+<body>
+    <!-- Skip navigation link for screen readers and keyboard users -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <header role="banner">
+        <img src="images/chitkara_logo.png" alt="Chitkara University Official Red and Black Logo" width="180" height="60">
+        <h1>Accessible Student Services Portal</h1>
+    </header>
+    <nav aria-label="Primary Navigation">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#contact">Accessible Contact Form</a></li>
+        </ul>
+    </nav>
+    <main id="main-content" role="main">
+        <section aria-labelledby="form-heading">
+            <h2 id="form-heading">Student Feedback &amp; Assistance Form</h2>
+            <form action="/submit-feedback" method="POST">
+               <!-- Explicit, accessible label binding with aria descriptions -->
+                <p>
+                    <label for="accStudentName">Student Full Name <span aria-hidden="true">*</span>:</label><br>
+                    <input type="text" id="accStudentName" name="accStudentName" required aria-required="true" aria-describedby="name-desc">
+                    <span id="name-desc" style="display:block; font-size:0.85rem; color:#555;">Enter first and last name as recorded in official ID.</span>
+                </p>
+              <p>
+                    <label for="accRollNumber">10-Digit Roll Number <span aria-hidden="true">*</span>:</label><br>
+                    <input type="text" id="accRollNumber" name="accRollNumber" required aria-required="true" pattern="[0-9]{10}">
+                </p>
+                <!-- Accessible Radio Group with Fieldset -->
+                <fieldset>
+                    <legend>Select Your Academic Shift</legend>
+                    <input type="radio" id="shiftMorning" name="academicShift" value="morning">
+                    <label for="shiftMorning">Morning Shift (8:30 AM - 2:30 PM)</label><br>
+                    <input type="radio" id="shiftEvening" name="academicShift" value="evening">
+                    <label for="shiftEvening">Evening Shift (10:00 AM - 4:30 PM)</label>
+                </fieldset>
+                <p>
+                    <label for="accFeedback">Describe Your Query or Grievance:</label><br>
+                    <textarea id="accFeedback" name="accFeedback" rows="4" cols="45"></textarea>
+                </p>
+                <button type="submit" aria-label="Submit your feedback form">Submit Record</button>
+            </form>
+        </section>
+    </main>
+    <footer role="contentinfo">
+        <p>&copy; 2026 Chitkara University. Fully compliant with WCAG 2.1 Level AA Accessibility Standards.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,35 @@
+* {
+  box-sizing: border-box;}
+body {
+  background-color: #f2f2f2;
+  margin: 40px;}
+.card {
+  width: 300px;
+  height: 260px;
+  background-color: #ffffff;
+  border: 2px solid #333333;
+  padding: 20px;
+  margin: 20px auto;}
+.title {
+  margin-top: 0;
+  margin-bottom: 10px;
+  background-color: #e6f0ff;
+  padding: 6px;}
+.desc {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+.price {
+  margin-top: 0;
+  margin-bottom: 16px;
+  border-top: 1px solid #cccccc;
+  padding-top: 8px;
+}
+.btn {
+  width: 120px;
+  height: 36px;
+  background-color: #2b6cb0;
+  color: #ffffff;
+  border: 1px solid #1e4e8c;
+  padding: 6px 10px;
+}

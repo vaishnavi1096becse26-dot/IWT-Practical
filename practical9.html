@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitkara Student Portal - Unified Dashboard</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; background: #f4f6f9; color: #333; }
+        header { background-color: #d32f2f; color: white; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+        nav { background: #212121; padding: 0.5rem 2rem; }
+        nav a { color: #fff; text-decoration: none; margin-right: 1.5rem; font-weight: 500; }
+        nav a:hover { color: #ffcdd2; }
+        .container { max-width: 1100px; margin: 2rem auto; padding: 0 1rem; }
+        .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
+        .card { background: white; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .alert-success { background: #e8f5e9; border-left: 5px solid #4caf50; padding: 1rem; margin-bottom: 1.5rem; color: #2e7d32; border-radius: 4px; }
+        .btn-primary { background: #d32f2f; color: white; border: none; padding: 0.6rem 1.2rem; border-radius: 4px; cursor: pointer; font-size: 1rem; }
+        .btn-primary:hover { background: #b71c1c; }
+        footer { background: #212121; color: #aaa; text-align: center; padding: 1.5rem; margin-top: 3rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <div>
+            <h2>Chitkara Student Portal</h2>
+            <small>Session 2026 - First Semester</small>
+        </div>
+        <div>
+            <span>Welcome, <strong>Vaishnavi Nag</strong> (BE-CSE)</span>
+        </div>
+    </header>
+    <nav>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#attendance">Attendance</a>
+        <a href="#grades">Examinations</a>
+        <a href="#fees">Fee Services</a>
+        <a href="#support">Grievance / Support</a>
+    </nav>
+    <div class="container">
+        <!-- UI/UX Feedback Alert Notification -->
+        <div class="alert-success" role="alert">
+            <strong>Success:</strong> Your IWT Practical Lab Slot has been confirmed for Friday, 10:00 AM.
+        </div>
+        <div class="card-grid">
+            <div class="card">
+                <h3>Academic Attendance</h3>
+                <p>Overall Cumulative Attendance: <strong>92.4%</strong></p>
+                <p>Status: <span style="color: green; font-weight: bold;">Eligible for Examination</span></p>
+                <button class="btn-primary">View Detailed Log</button>
+            </div>
+            <div class="card">
+                <h3>Continuous Assessments (CAT)</h3>
+                <p>CAT-1 Assessment Score: <strong>28/30</strong></p>
+                <p>Upcoming: CAT-2 evaluation commences in 3 weeks.</p>
+                <button class="btn-primary">Check Grade Sheet</button>
+            </div>
+            <div class="card">
+                <h3>Quick Service Request</h3>
+                <form>
+                    <label for="reqType">Request Certificate:</label><br>
+                    <select id="reqType" style="width: 100%; padding: 0.5rem; margin: 0.5rem 0;">
+                        <option>Bonafide Certificate</option>
+                        <option>Hostel Clearance</option>
+                        <option>Transcript Verification</option>
+                    </select>
+                    <button type="button" class="btn-primary" style="width: 100%;">Submit Request</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <p>&copy; 2026 Chitkara University Student Information System. Optimized for accessibility and usability.</p>
+    </footer>
+</body>
+</html>

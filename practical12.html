@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors, Specificity &amp; Inheritance Demo</title>
+    <style>
+        /* 1. Element Selector */
+        p {
+            font-family: Arial, sans-serif;
+            color: #444444; /* Inherited by child text */
+            font-size: 15px;
+        }
+
+        /* 2. Class Selector (Specificity: 0,0,1,0) */
+        .profile-card {
+            background-color: #fcfcfc;
+            border: 1px solid #ddd;
+            padding: 20px;
+            margin: 15px;
+            border-radius: 8px;
+        }
+
+        /* 3. ID Selector (Specificity: 0,1,0,0) */
+        #primary-student {
+            border: 2px solid #2980b9;
+            box-shadow: 0 4px 8px rgba(41, 128, 185, 0.2);
+        }
+
+        /* 4. Attribute Selector */
+        a[target="_blank"] {
+            color: #d35400;
+            font-weight: bold;
+        }
+
+        input[type="email"] {
+            background-color: #f0f8ff;
+            border: 1px solid #2980b9;
+        }
+
+        /* 5. Combined / Descendant / Child Selectors */
+        /* Descendant */
+        .profile-card span {
+            font-weight: bold;
+        }
+
+        /* Direct Child Selector (Specificity: 0,0,1,1) */
+        .profile-card > h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #e74c3c;
+            padding-bottom: 5px;
+        }
+
+        /* Specificity Resolution Demonstration:
+           Element: 0,0,0,1
+           Class: 0,0,1,0
+           ID: 0,1,0,0
+           Inline Style: 1,0,0,0
+        */
+        .status-badge {
+            color: orange;
+        }
+        #lead-status {
+            color: green; /* Overrides .status-badge due to higher ID specificity */
+        }
+    </style>
+</head>
+<body>
+    <div class="profile-card" id="primary-student">
+        <h2>Vaishnavi Nag</h2>
+        <p><span>Subject Code:</span> 26CSE0106</p>
+        <p><span>Academic Batch:</span> 2026 (BE-CSE)</p>
+        <p class="status-badge" id="lead-status">
