@@ -1,150 +1,281 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Campus Event & Lab Mini Project</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-    <style>
-      @keyframes floatBadge {
-        0% { transform: translateY(0); }
-        50% { transform: translateY(-3px); }
-        100% { transform: translateY(0); }
-      }
 
-      .project-card:hover {
-        transform: translateY(-5px);
-      }
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-      .project-card:hover img {
-        transform: scale(1.05);
-      }
+    <title>VogueVerse - Fashion Store</title>
 
-      .action-btn:hover {
-        transform: translateY(-2px);
-      }
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
-      @media (max-width: 576px) {
-        .hero-title {
-          font-size: 1.6rem !important;
-        }
-      }
-    </style>
-  </head>
-  <body class="bg-light text-dark">
+    <!-- My CSS File -->
+    <link rel="stylesheet" href="practical24.css">
+</head>
 
-    <!-- Bootstrap 5.3 Responsive Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-      <div class="container">
-        <a class="navbar-brand" href="#">CampusMiniProject</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="mainNav">
-          <ul class="navbar-nav ms-auto">
-            <li class="nav-item">
-              <a class="nav-link active" href="#modules">Modules</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#media-check">Media & Optimization</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#register">Register</a>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </nav>
+<body>
 
-    <!-- Hero Header -->
-    <header class="bg-primary text-white text-center py-4 mb-4">
-      <div class="container">
-        <span style="display: inline-block; background-color: #f59e0b; color: #111827; font-size: 12px; font-weight: bold; padding: 3px 10px; border-radius: 12px; margin-bottom: 8px; animation: floatBadge 2s infinite;">MINI PROJECT</span>
-        <h1 class="hero-title h2 mb-1">Web Technologies Integrated Mini Project</h1>
-        <p class="mb-0">HTML5, CSS3 Animations, Bootstrap 5.3, Testing, Optimization & Deployment</p>
-      </div>
+    <!-- Header -->
+    <header class="text-center">
+        <h1>VogueVerse</h1>
+        <p>Fashion is what you buy. Style is what you do with it!</p>
     </header>
 
-    <!-- Main Grid Content -->
-    <main class="container mb-5">
-      <div class="row g-4" id="modules">
-        <div class="col-12 col-md-6 col-lg-4">
-          <div class="card h-100 project-card" style="transition: transform 0.3s ease;">
-            <img src="https://via.placeholder.com/360x180.jpg?text=HTML5+%26+CSS3" class="card-img-top" alt="HTML5 and CSS3 module card" loading="lazy" style="height: 180px; object-fit: cover; transition: transform 0.3s ease;">
-            <div class="card-body">
-              <h2 class="h5 card-title">HTML5 & CSS3</h2>
-              <p class="card-text">Semantic tags, transforms, transitions, and keyframe animations.</p>
-              <a href="#register" class="btn btn-primary btn-sm action-btn" style="transition: transform 0.2s ease;">Explore</a>
-            </div>
-          </div>
-        </div>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
 
-        <div class="col-12 col-md-6 col-lg-4">
-          <div class="card h-100 project-card" style="transition: transform 0.3s ease;">
-            <img src="https://via.placeholder.com/360x180.jpg?text=Bootstrap+5.3" class="card-img-top" alt="Bootstrap 5.3 grid card" loading="lazy" style="height: 180px; object-fit: cover; transition: transform 0.3s ease;">
-            <div class="card-body">
-              <h2 class="h5 card-title">Bootstrap 5.3 Grid</h2>
-              <p class="card-text">Responsive columns, navbar, cards, and form controls.</p>
-              <a href="#register" class="btn btn-primary btn-sm action-btn" style="transition: transform 0.2s ease;">Explore</a>
-            </div>
-          </div>
-        </div>
+            <a class="navbar-brand" href="#home">VogueVerse</a>
 
-        <div class="col-12 col-md-12 col-lg-4">
-          <div class="card h-100 project-card" style="transition: transform 0.3s ease;">
-            <img src="https://via.placeholder.com/360x180.jpg?text=Testing+%26+Deploy" class="card-img-top" alt="Testing and deployment card" loading="lazy" style="height: 180px; object-fit: cover; transition: transform 0.3s ease;">
-            <div class="card-body">
-              <h2 class="h5 card-title">QA & Deployment</h2>
-              <p class="card-text">DevTools checks, W3C validation, lazy media, and repository setup.</p>
-              <a href="#media-check" class="btn btn-outline-secondary btn-sm action-btn" style="transition: transform 0.2s ease;">Inspect</a>
-            </div>
-          </div>
-        </div>
-      </div>
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#mynav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
 
-      <!-- Media Optimization & Registration Row -->
-      <div class="row g-4 mt-2">
-        <div class="col-12 col-lg-6" id="media-check">
-          <div class="card h-100">
-            <div class="card-body">
-              <h2 class="h5 card-title">Optimized Media Preview</h2>
-              <p class="card-text">Video uses <code>preload="none"</code> so bandwidth is only used on play.</p>
-              <video controls preload="none" class="w-100 rounded" style="max-height: 220px;">
-                <source src="project-demo.mp4" type="video/mp4">
-                Your browser does not support HTML5 video.
-              </video>
-            </div>
-          </div>
-        </div>
+            <div class="collapse navbar-collapse" id="mynav">
+                <ul class="navbar-nav ms-auto">
 
-        <div class="col-12 col-lg-6" id="register">
-          <div class="card h-100">
-            <div class="card-body">
-              <h2 class="h5 card-title">Student Mini Project Entry</h2>
-              <form>
-                <div class="mb-3">
-                  <label for="stuName" class="form-label">Student Name</label>
-                  <input type="text" class="form-control" id="stuName" placeholder="Enter your name">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#women">Women</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#men">Men</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#accessories">Accessories</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+
+        <h2>Welcome to VogueVerse</h2>
+
+        <p>Find your favourite outfits and accessories at one place.</p>
+
+        <a href="#women" class="btn btn-dark">Explore Now</a>
+
+    </section>
+
+    <!-- Introduction -->
+    <div class="container text-center intro">
+
+        <h2>Our Fashion Store</h2>
+
+        <p>
+            Welcome to VogueVerse Fashion Store. Here you can find
+            different types of clothes, shoes, bags and accessories.
+            We try to provide stylish products at affordable prices.
+        </p>
+
+    </div>
+
+    <!-- Women's Collection -->
+    <section id="women" class="container">
+
+        <h2 class="heading">Women's Collection</h2>
+
+        <div class="row">
+
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="https://www.hellocurve.com/cdn/shop/files/plus-size-beige-floral-dress_1.jpg?v=1703068354"
+                        class="card-img-top" alt="Floral dress">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Floral Dress</h5>
+                        <p class="card-text">Price: ₹1299</p>
+                        <button class="btn btn-secondary">Buy Now</button>
+                    </div>
                 </div>
-                <div class="mb-3">
-                  <label for="stuEmail" class="form-label">College Email</label>
-                  <input type="email" class="form-control" id="stuEmail" placeholder="name@college.edu">
-                </div>
-                <button type="submit" class="btn btn-success action-btn" style="transition: transform 0.2s ease;">Submit Details</button>
-              </form>
             </div>
-          </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="https://images.squarespace-cdn.com/content/v1/626ec62486867e5389202158/1760719609239-P311CDCFNM6MSITCKXPV/FS-0000-42-Edit.jpg"
+                        class="card-img-top" alt="White handbag">
+
+                    <div class="card-body">
+                        <h5 class="card-title">White Handbag</h5>
+                        <p class="card-text">Price: ₹999</p>
+                        <button class="btn btn-secondary">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="https://imagensblogs.nyc3.digitaloceanspaces.com/modafeminina/2023/06/14101402/Fotos-oculos-escuros-preto-minimalista-acessorios.webp"
+                        class="card-img-top" alt="Black sunglasses">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Black Sunglasses</h5>
+                        <p class="card-text">Price: ₹599</p>
+                        <button class="btn btn-secondary">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
         </div>
-      </div>
-    </main>
+
+    </section>
+
+    <!-- Men's Collection -->
+    <section id="men" class="container">
+
+        <h2 class="heading">Men's Collection</h2>
+
+        <div class="row">
+
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="https://houseofvinterberg.com/assets/garderobe-hero.webp"
+                        class="card-img-top" alt="Folded clothes">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Casual Clothes</h5>
+                        <p class="card-text">Price: ₹1499</p>
+                        <button class="btn btn-secondary">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="https://api.cezma.cloud/storage/categories/1758195247mlabs-rgal.png"
+                        class="card-img-top" alt="Folded shirts and jeans">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Everyday Wear</h5>
+                        <p class="card-text">Price: ₹1099</p>
+                        <button class="btn btn-secondary">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="https://mir-s3-cdn-cf.behance.net/project_modules/2800_opt_1/9ce48468365529.60d4c7e73538d.jpg"
+                        class="card-img-top" alt="Brown formal shoes">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Formal Shoes</h5>
+                        <p class="card-text">Price: ₹1899</p>
+                        <button class="btn btn-secondary">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Accessories -->
+    <section id="accessories" class="container">
+
+        <h2 class="heading">Accessories</h2>
+
+        <div class="row">
+
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="https://cdn.shopify.com/s/files/1/0814/4319/3114/files/de17c02f-3ab0-4714-9bb3-1c39dd517302.webp?v=1753984031"
+                        class="card-img-top" alt="Jewellery">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Jewellery Set</h5>
+                        <p class="card-text">Price: ₹799</p>
+                        <button class="btn btn-secondary">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="https://img.alicdn.com/img/ibank/O1CN01c1zObp2GLbDZlOEvr_%21%212208280808999-0-cib.jpg"
+                        class="card-img-top" alt="Beige handbag">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Beige Tote Bag</h5>
+                        <p class="card-text">Price: ₹899</p>
+                        <button class="btn btn-secondary">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card">
+                    <img src="https://mir-s3-cdn-cf.behance.net/project_modules/2800_opt_1/9ce48468365529.60d4c7e73538d.jpg"
+                        class="card-img-top" alt="Brown shoes">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Classic Shoes</h5>
+                        <p class="card-text">Price: ₹1499</p>
+                        <button class="btn btn-secondary">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- About Us -->
+    <section id="about" class="about">
+
+        <div class="container text-center">
+
+            <h2>About Us</h2>
+
+            <p>
+                VogueVerse is a small online fashion store project.
+                Our website provides different fashion collections
+                for men and women. We want to make shopping simple
+                and easy for everyone.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="container text-center contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Email: vogueverse@gmail.com</p>
+        <p>Instagram: @vogueverse</p>
+        <p>Phone: 9876543210</p>
+
+    </section>
 
     <!-- Footer -->
-    <footer class="bg-dark text-white text-center py-3">
-      <div class="container">
-        <p class="mb-0 small">Mini Project - abhaydhanrajbansal0904 / web-tech-lab</p>
-      </div>
+    <footer class="text-center">
+
+        <p>Copyright 2026 VogueVerse Fashion Store</p>
+        <p>Made for IWT Mini Project</p>
+
     </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
-  </body>
+</body>
 </html>

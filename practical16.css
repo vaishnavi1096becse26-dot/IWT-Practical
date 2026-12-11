@@ -1,105 +1,174 @@
+
+* {
+    box-sizing: border-box;
+}
+
 body {
-  font-family: Arial, sans-serif;
-  background-color: #f4f6f9;
-  color: #222222;
-  margin: 0;
-  padding: 20px;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
 }
 
-.header {
-  background-color: #1e3a8a;
-  color: #ffffff;
-  padding: 16px;
-  margin-bottom: 16px;
+/* Header */
+
+header {
+    background-color: #6f3e2e;
+    color: white;
+    text-align: center;
+    padding: 20px;
 }
 
-.header h1 {
-  margin: 0;
+/* Navigation */
+
+nav {
+    background-color: #38251d;
+    text-align: center;
+    padding: 15px;
 }
 
-.header h1::after {
-  content: " - Lab 4";
-  font-size: 16px;
-  font-weight: normal;
-  color: #bfdbfe;
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
 }
 
-.nav {
-  margin-bottom: 20px;
+/* Pseudo-class :hover */
+
+nav a:hover {
+    color: orange;
+    text-decoration: underline;
 }
 
-.nav a {
-  text-decoration: none;
-  color: #1e3a8a;
-  font-weight: bold;
-  margin-right: 16px;
+/* Welcome section */
+
+.welcome {
+    text-align: center;
+    padding: 40px;
+    background-color: #f5dfc4;
 }
 
-.nav a:hover {
-  color: #dc2626;
-  text-decoration: underline;
+/* Pseudo-element ::before */
+
+.welcome h2::before {
+    content: "☕ ";
 }
 
-.container {
-  max-width: 750px;
-  margin: 0 auto;
+/* Pseudo-element ::after */
+
+.welcome h2::after {
+    content: " ☕";
 }
 
-.box {
-  background-color: #ffffff;
-  border: 1px solid #cbd5e1;
-  padding: 16px;
-  margin-bottom: 16px;
+button {
+    background-color: #6f3e2e;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    cursor: pointer;
+    border-radius: 5px;
 }
 
-.box h2::before {
-  content: "# ";
-  color: #2563eb;
+/* Pseudo-class :hover */
+
+button:hover {
+    background-color: orange;
+    color: black;
 }
 
-.box:first-child {
-  border-left: 4px solid #2563eb;
+/* Pseudo-class :active */
+
+button:active {
+    background-color: darkred;
+    color: white;
 }
 
-.topics {
-  list-style: none;
-  padding-left: 0;
+/* Menu heading */
+
+.menu-heading {
+    text-align: center;
+    color: #6f3e2e;
+    margin-top: 30px;
 }
 
-.topics li {
-  margin-bottom: 6px;
+/* Pseudo-element ::after */
+
+.menu-heading::after {
+    content: "";
+    display: block;
+    width: 100px;
+    height: 3px;
+    background-color: orange;
+    margin: 10px auto;
 }
 
-.topics li::before {
-  content: "> ";
-  color: #16a34a;
-  font-weight: bold;
+/* Food cards */
+
+.menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 30px;
 }
 
-input {
-  padding: 6px 8px;
-  border: 1px solid #94a3b8;
-  margin: 8px 6px 8px 0;
+.food-card {
+    background-color: white;
+    width: 280px;
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    transition: 0.3s;
 }
 
-input:focus {
-  outline: none;
-  border-color: #2563eb;
-  background-color: #eff6ff;
+/* Pseudo-class :hover */
+
+.food-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 5px 15px #ccc;
 }
 
-.btn {
-  padding: 7px 14px;
-  background-color: #2563eb;
-  color: #ffffff;
-  border: none;
-  cursor: pointer;
+/* Pseudo-class :first-child */
+
+.food-card:first-child {
+    border: 2px solid orange;
 }
 
-.btn:hover {
-  background-color: #1d4ed8;
+/* Pseudo-class :nth-child() */
+
+.food-card:nth-child(2) {
+    background-color: #fff0df;
 }
 
-.btn:active {
-  background-color: #1e40af;
+/* Pseudo-element ::before */
+
+.food-card h3::before {
+    content: "★ ";
+    color: orange;
+}
+
+.food-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.food-card h4 {
+    color: #6f3e2e;
+}
+
+/* Footer */
+
+footer {
+    background-color: #38251d;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Footer pseudo-element */
+
+footer p::after {
+    content: " ❤️";
 }

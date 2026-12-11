@@ -1,59 +1,214 @@
+
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Chitkara University</title>
-  <style>
-    a:hover {
-      color: #ffcc00;
-    }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    input:focus {
-      border-color: #1e3a8a;
-      outline: none;
-    }
-  </style>
+    <title>ABC College Website</title>
+
+    <!-- Internal CSS -->
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        /* Header */
+
+        header {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* Navigation Bar */
+
+        nav {
+            background-color: black;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 17px;
+        }
+
+        nav a:hover {
+            color: orange;
+            text-decoration: underline;
+        }
+
+        /* Welcome Section */
+
+        .welcome {
+            background-color: lightblue;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: darkblue;
+            color: white;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background-color: navy;
+        }
+
+        /* Content Sections */
+
+        .content {
+            background-color: white;
+            margin: 20px auto;
+            padding: 25px;
+            width: 90%;
+            border-radius: 8px;
+        }
+
+        .content h2 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        /* Course Cards */
+
+        .course-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .course {
+            background-color: #e6efff;
+            padding: 20px;
+            width: 30%;
+            text-align: center;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+
+        /* Contact Section */
+
+        #contact {
+            text-align: center;
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* Responsive Design */
+
+        @media screen and (max-width: 600px) {
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .course {
+                width: 100%;
+            }
+
+            .welcome {
+                padding: 30px 10px;
+            }
+        }
+
+    </style>
 </head>
-<body style="font-family: Arial, sans-serif; margin: 0; background-color: #f4f6f9; color: #222222;">
 
-  <header style="background-color: #1e3a8a; color: #ffffff; padding: 16px; text-align: center;">
-    <h1 style="margin: 0 0 8px;">Chitkara University</h1>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>ABC College</h1>
+        <p>Knowledge, Growth and Success</p>
+    </header>
+
+    <!-- Navigation -->
     <nav>
-      <a href="#about" style="color: #ffffff; text-decoration: none; margin: 0 12px;">About</a>
-      <a href="#departments" style="color: #ffffff; text-decoration: none; margin: 0 12px;">Departments</a>
-      <a href="#contact" style="color: #ffffff; text-decoration: none; margin: 0 12px;">Contact</a>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact</a>
     </nav>
-  </header>
 
-  <main style="max-width: 800px; margin: 20px auto; padding: 0 16px;">
-    <section id="about" style="background-color: #ffffff; border: 1px solid #cccccc; padding: 16px; margin-bottom: 16px;">
-      <h2 style="margin-top: 0;">About College</h2>
-      <p style="margin-bottom: 0;">Chitkara University offers undergraduate and lab-focused technical programs.</p>
+    <!-- Home Section -->
+    <section id="home" class="welcome">
+        <h2>Welcome to ABC College</h2>
+        <p>Building a better future through quality education.</p>
+        <a href="#courses" class="btn">Explore Courses</a>
     </section>
 
-    <section id="departments" style="background-color: #ffffff; border: 1px solid #cccccc; padding: 16px; margin-bottom: 16px;">
-      <h2 style="margin-top: 0;">Departments</h2>
-      <ul style="margin: 0; padding-left: 20px;">
-        <li>Computer Science</li>
-        <li>Electronics</li>
-        <li>Mechanical</li>
-      </ul>
+    <!-- About Section -->
+    <section id="about" class="content">
+        <h2>About Our College</h2>
+        <p>
+            ABC College provides quality education and
+            opportunities for students to learn and grow.
+        </p>
     </section>
 
-    <section id="contact" style="background-color: #ffffff; border: 1px solid #cccccc; padding: 16px;">
-      <h2 style="margin-top: 0;">Contact Us</h2>
-      <form>
-        <label for="email" style="display: block; margin-bottom: 6px;">Student Email:</label>
-        <input type="email" id="email" placeholder="name@college.edu" style="padding: 8px; border: 1px solid #999999; width: 250px;">
-        <button type="submit" style="padding: 8px 14px; background-color: #1e3a8a; color: #ffffff; border: none; cursor: pointer;">Send</button>
-      </form>
-    </section>
-  </main>
+    <!-- Courses Section -->
+    <section id="courses" class="content">
+        <h2>Our Courses</h2>
 
-  <footer style="background-color: #222222; color: #ffffff; text-align: center; padding: 12px; margin-top: 24px;">
-    <p style="margin: 0;">&copy; 2026 Chitkara University</p>
-  </footer>
+        <div class="course-container">
+
+            <div class="course">
+                <h3>Computer Science</h3>
+                <p>Learn programming and computer technologies.</p>
+            </div>
+
+            <div class="course">
+                <h3>Business Management</h3>
+                <p>Learn business and management skills.</p>
+            </div>
+
+            <div class="course">
+                <h3>Mechanical Engineering</h3>
+                <p>Learn about machines and engineering.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="content">
+        <h2>Contact Us</h2>
+        <p>Email: info@abccollege.com</p>
+        <p>Phone: 9876543210</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 ABC College. All Rights Reserved.</p>
+    </footer>
 
 </body>
 </html>

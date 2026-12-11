@@ -1,50 +1,61 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="UTF-8">
-  <title>Student Notes Page</title>
-  <link rel="stylesheet" href="practical16.css">
+    <title>Cozy Cafe</title>
+    <link rel="stylesheet" href="practical16.css">
 </head>
+
 <body>
 
-  <header class="header">
-    <h1>Web Tech Study Notes</h1>
-  </header>
+    <header>
+        <h1>Cozy Cafe</h1>
+        <p>Good Food, Good Mood!</p>
+    </header>
 
-  <nav class="nav">
-    <a href="#html">HTML</a>
-    <a href="#css">CSS</a>
-    <a href="#selectors">Selectors</a>
-  </nav>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Menu</a>
+        <a href="#">About Us</a>
+        <a href="#">Contact</a>
+    </nav>
 
-  <main class="container">
-    <section id="html" class="box">
-      <h2>HTML Basics</h2>
-      <p>HTML structures web pages using elements like headings, paragraphs, links, and lists.</p>
-      <ul class="topics">
-        <li>Semantic tags</li>
-        <li>Forms and inputs</li>
-        <li>Links and lists</li>
-      </ul>
+    <section class="welcome">
+        <h2>Welcome to Cozy Cafe</h2>
+        <p>Enjoy delicious food and refreshing drinks with us.</p>
+        <button>Explore Menu</button>
     </section>
 
-    <section id="css" class="box">
-      <h2>CSS Styling</h2>
-      <p>CSS controls colors, spacing, layout, and how elements respond to user actions.</p>
-      <ul class="topics">
-        <li>Box model and spacing</li>
-        <li>Flexbox and media queries</li>
-        <li>Pseudo-classes and elements</li>
-      </ul>
-    </section>
+    <h2 class="menu-heading">Our Special Menu</h2>
 
-    <section id="selectors" class="box">
-      <h2>Practice Input</h2>
-      <label for="student-name">Enter your name:</label>
-      <input type="text" id="student-name" placeholder="Your name">
-      <button type="submit" class="btn">Submit</button>
-    </section>
-  </main>
+    <div class="menu">
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=500" alt="Burger">
+            <h3>Cheese Burger</h3>
+            <p>Delicious burger with cheese and fresh vegetables.</p>
+            <h4>₹149</h4>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-157 pizza" alt="Pizza">
+            <h3>Veg Pizza</h3>
+            <p>Fresh pizza topped with cheese and vegetables.</p>
+            <h4>₹199</h4>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=500" alt="Coffee">
+            <h3>Cold Coffee</h3>
+            <p>Refreshing cold coffee with a creamy taste.</p>
+            <h4>₹99</h4>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Visit Cozy Cafe | Thank You!</p>
+    </footer>
 
 </body>
 </html>

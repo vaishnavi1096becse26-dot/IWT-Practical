@@ -1,0 +1,162 @@
+
+body {
+    background-color: #fff8f5;
+    font-family: Arial;
+    margin: 0;
+}
+
+/* Header */
+
+header {
+    background-color: #ead5d5;
+    padding: 20px;
+}
+
+header h1 {
+    color: #805d65;
+    font-size: 40px;
+}
+
+header p {
+    color: #65464f;
+}
+
+/* Navigation */
+
+.navbar {
+    background-color: #b58c93;
+}
+
+.navbar-brand {
+    color: white;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: white;
+}
+
+.nav-link:hover {
+    color: #ffe3e3;
+}
+
+/* Home */
+
+.home {
+    background-color: #f1e4df;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.home h2 {
+    color: #805d65;
+    font-size: 35px;
+}
+
+.home p {
+    font-size: 18px;
+    margin-top: 15px;
+    margin-bottom: 25px;
+}
+
+/* Introduction */
+
+.intro {
+    padding: 40px;
+}
+
+.intro h2 {
+    color: #805d65;
+}
+
+.intro p {
+    line-height: 1.7;
+}
+
+/* Headings */
+
+.heading {
+    text-align: center;
+    color: #805d65;
+    margin-bottom: 30px;
+    margin-top: 20px;
+}
+
+/* Product cards */
+
+.card {
+    border: 1px solid #d9bfc0;
+    text-align: center;
+    height: 100%;
+}
+
+.card img {
+    height: 230px;
+    object-fit: cover;
+}
+
+.card-title {
+    color: #805d65;
+}
+
+.card button {
+    background-color: #b58c93;
+    border: none;
+}
+
+.card button:hover {
+    background-color: #805d65;
+}
+
+/* About */
+
+.about {
+    background-color: #f1e4df;
+    padding: 45px;
+}
+
+.about h2 {
+    color: #805d65;
+    margin-bottom: 20px;
+}
+
+.about p {
+    line-height: 1.8;
+}
+
+/* Contact */
+
+.contact {
+    padding: 40px;
+}
+
+.contact h2 {
+    color: #805d65;
+    margin-bottom: 20px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #b58c93;
+    color: white;
+    padding: 20px;
+}
+
+/* Responsive design */
+
+@media screen and (max-width: 768px) {
+
+    .home h2 {
+        font-size: 27px;
+    }
+
+    .card img {
+        height: 200px;
+    }
+
+    .intro {
+        padding: 25px;
+    }
+
+}

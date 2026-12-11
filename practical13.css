@@ -1,35 +1,74 @@
 * {
-  box-sizing: border-box;}
+    box-sizing: border-box;
+}
+
+/* Body styling */
+
 body {
-  background-color: #f2f2f2;
-  margin: 40px;}
+    font-family: Arial;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #243b64;
+}
+
+.container {
+    width: 100%;
+    text-align: center;
+}
+
+/* Card styling */
+
 .card {
-  width: 300px;
-  height: 260px;
-  background-color: #ffffff;
-  border: 2px solid #333333;
-  padding: 20px;
-  margin: 20px auto;}
-.title {
-  margin-top: 0;
-  margin-bottom: 10px;
-  background-color: #e6f0ff;
-  padding: 6px;}
-.desc {
-  margin-top: 0;
-  margin-bottom: 12px;
+    background-color: white;
+    width: 250px;
+    height: 300px;
+    border: 2px solid #243b64;
+    padding: 20px;
+    margin: 15px;
+    display: inline-block;
+    border-radius: 10px;
+    vertical-align: top;
 }
+
+/* Card heading */
+
+.card h2 {
+    color: #243b64;
+}
+
+/* Card paragraph */
+
+.card p {
+    color: #555555;
+    line-height: 1.5;
+}
+
+/* Price styling */
+
 .price {
-  margin-top: 0;
-  margin-bottom: 16px;
-  border-top: 1px solid #cccccc;
-  padding-top: 8px;
+    color: green;
+    font-size: 20px;
+    font-weight: bold;
 }
-.btn {
-  width: 120px;
-  height: 36px;
-  background-color: #2b6cb0;
-  color: #ffffff;
-  border: 1px solid #1e4e8c;
-  padding: 6px 10px;
+
+/* Button styling */
+
+button {
+    background-color: #243b64;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Button hover effect */
+
+button:hover {
+    background-color: #4169a1;
 }
